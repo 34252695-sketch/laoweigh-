@@ -174,3 +174,22 @@ Claude接手后，先检查：
 - 网页落地页：把“超载处罚提醒”引导到“企业需要建立称重管理系统”，最终按钮是发送项目需求。
 
 目前不要把“1月14日重罚”作为唯一卖点。它只能作为时效性入口，核心销售理由仍然是：企业需要可靠的车辆称重、记录和管理方案。
+
+## 9. 2026-12-18执行记录
+
+已完成检查报告中的任务1和任务2：
+
+- `og:image`改为正式绝对地址，并增加`og:url`；
+- JSON-LD品牌名改为`LAO WEIGH`，增加网站地址和favicon logo；
+- 所有网页图片增加尺寸，首屏以外图片使用懒加载；
+- 增加深蓝白色W图标`favicon.svg`；
+- 菜单按钮增加`aria-expanded`和`aria-controls`；
+- 删除未使用的`.principles`和`.principle`样式；
+- 提高小字号文字的可读性；
+- README已更新为GitHub Pages + `laoweigh.store`部署说明；
+- 产品01图片改为`pit-scale.jpg`；
+- 产品02图片改为`main-weighbridge.jpg`，文案覆盖基坑式和无基坑式；
+- 产品03保留`unattended-4lang.jpg`，页面描述改为电脑+摄像头管理称重流程；
+- 含道闸 / 红绿灯的`complete-solution.jpg`不再用于网页，系统区块暂用无道闸的`hero-scene.jpg`。
+
+仍未完成：真实联系方式、WhatsApp、固定底部联系条、Messenger主题参数、GA4 / Meta Pixel、基坑 / 无基坑专用无文字图片，以及老挝语母语审核。
